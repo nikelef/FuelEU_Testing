@@ -710,7 +710,7 @@ if rows:
             pooling_cost_eur = pooling_price_usd_per_tonne * exchange_rate * abs(compliance_balance) if pooling_price_usd_per_tonne > 0 else 0.0
             total_with_pooling = (total_cost if user_entered_prices else 0.0) + pooling_cost_eur + (ets_cost if eua_price > 0 else 0.0)
             if pooling_price_usd_per_tonne > 0:
-                st.metric("Pooling Cost (Eur)", f"{pooling_cost_eur:,.2f}")
+                st.metric("Pooling Cost (Eur)", f"{total_with_pooling:,.2f}")
 
         # --- ADD BIO FUEL (ADDITION) ---
         with st.expander("**Add Bio Fuel**", expanded=False):
