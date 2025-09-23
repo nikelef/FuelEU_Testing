@@ -957,7 +957,7 @@ if rows:
                 "Initial fuels" + (" + Penalty" if penalty > 0 else "") + (" + EU ETS" if eua_price > 0 else ""), f"{(conservative_total):,.2f}")
             
             # Pooling Option
-            if pooling_price_usd_per_tonne and eua_price > 0:    
+            if pooling_price_usd_per_tonne > 0:    
                 st.metric("Initial fuels + Pooling" + (" + EU ETS" if eua_price > 0 else "") + " (No Penalty)", f"{total_with_pooling:,.2f}")
 
             # Bio fuel addition (if priced)
